@@ -1,0 +1,12 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
